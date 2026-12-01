@@ -1,7 +1,7 @@
 # DutchQuill AI: Python-pakketten voor scripts/dq.
 # Ondergrenzen in plaats van vaste versies, zodat elke Python-versie (3.10+) passende wheels krijgt.
 python-docx>=1.1,<2
-lxml>=5.0
+lxml>=6.2.0
 reportlab>=4.0,<5
 matplotlib>=3.8,<4
 numpy>=1.26
